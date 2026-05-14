@@ -1,0 +1,7 @@
+vendor/
+.env
+uploads/products/
+uploads/staff/
+uploads/gallery/
+.DS_Store
+node_modules/

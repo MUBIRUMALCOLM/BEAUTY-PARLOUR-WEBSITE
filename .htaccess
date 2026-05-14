@@ -1,0 +1,22 @@
+# .htaccess
+# Protect sensitive directories
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Redirect direct access to backend folders
+    RewriteRule ^(config|includes|functions|database)($|/) - [F,L]
+
+    # Ensure uploads directory is accessible only for images
+    <FilesMatch "\.(php|phtml|php[3457]?|phar)$">
+        Require all denied
+    </FilesMatch>
+
+    # Optional: pretty routing support for API /admin
+    RewriteRule ^admin/?$ admin/index.php [L,QSA]
+    RewriteRule ^admin/products/?$ admin/products/index.php [L,QSA]
+    RewriteRule ^admin/orders/?$ admin/orders/index.php [L,QSA]
+    RewriteRule ^admin/bookings/?$ admin/bookings/index.php [L,QSA]
+</IfModule>
+
+# Prevent directory indexing
+Options -Indexes

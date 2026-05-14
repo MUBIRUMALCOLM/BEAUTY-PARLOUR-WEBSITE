@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — Luxury Beauty & Spa</title>
+<link rel="stylesheet" href="index.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-petals" id="loaderPetals"></div>
+  <div class="loader-brand">LUMIÈRE</div>
+  <div class="loader-sub">Luxury Beauty & Spa</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NOTIFICATION -->
+<div class="notification" id="notification">
+  <span class="notif-icon">✓</span>
+  <span id="notifText">Added to cart!</span>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-close" onclick="closeMobileMenu()">✕</div>
+  <ul class="mobile-menu-links">
+    <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+    <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+    <li><a href="#services" onclick="closeMobileMenu()">Services</a></li>
+    <li><a href="#shop" onclick="closeMobileMenu()">Shop</a></li>
+    <li><a href="#gallery" onclick="closeMobileMenu()">Gallery</a></li>
+    <li><a href="#blog" onclick="closeMobileMenu()">Blog</a></li>
+    <li><a href="#contact" onclick="closeMobileMenu()">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-ctas">
+    <button class="btn-primary" onclick="openBooking();closeMobileMenu();">Book Appointment</button>
+    <button class="btn-outline-white" onclick="openDashboard('customer')">My Account</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">LUMIÈRE</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+    <button class="nav-cart-btn" onclick="openCart()" title="Cart">
+      🛍️
+      <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+    <button class="nav-btn" onclick="openBooking()">Book Now</button>
+    <div class="hamburger" onclick="openMobileMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600&q=80')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1600&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Where Beauty Meets Luxury</div>
+    <h1 class="hero-title">Elevate Your <em>Natural</em><br>Beauty & Glow</h1>
+    <p class="hero-sub">Premium Beauty Services · Luxury Products · Expert Care</p>
+    <div class="hero-ctas">
+      <button class="btn-primary" onclick="openBooking()">✦ Book Appointment</button>
+      <a href="#shop" class="btn-outline-white">Shop Products →</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+  <div class="hero-slide-dots" id="slideDots"></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item">✦ Hair Styling <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Bridal Packages <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Luxury Facials <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Massage Therapy <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Nail Art & Pedicure <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Skin Care Treatments <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Premium Wigs <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Same Day Booking <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Hair Styling <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Bridal Packages <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Luxury Facials <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Massage Therapy <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Nail Art & Pedicure <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Skin Care Treatments <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Premium Wigs <span class="marquee-dot"></span></span>
+    <span class="marquee-item">✦ Same Day Booking <span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-section">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <div class="stat-number"><span class="counter" data-target="5000">0</span><span class="stat-plus">+</span></div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number"><span class="counter" data-target="12">0</span></div>
+      <div class="stat-label">Expert Stylists</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number"><span class="counter" data-target="8">0</span></div>
+      <div class="stat-label">Years of Excellence</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number"><span class="counter" data-target="150">0</span><span class="stat-plus">+</span></div>
+      <div class="stat-label">Beauty Products</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-grid">
+    <div class="reveal">
+      <div class="section-label">Our Story</div>
+      <h2 class="section-title">Crafted with <em>Passion</em>,<br>Delivered with Care</h2>
+      <p class="section-sub">LUMIÈRE was born from a desire to create a sanctuary where every woman feels celebrated. For over 8 years, we have been Kampala's premier destination for luxury beauty and wellness.</p>
+      <p class="section-sub" style="margin-top:1rem;">Our certified stylists blend international techniques with local beauty traditions to create an experience that's truly one of a kind.</p>
+      <div style="display:flex;gap:2rem;margin-top:2.5rem;flex-wrap:wrap;">
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--rose-gold);">ISO</div>
+          <div style="font-size:0.7rem;color:var(--text-light);letter-spacing:0.1em;text-transform:uppercase;">Certified Salon</div>
+        </div>
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--rose-gold);">100%</div>
+          <div style="font-size:0.7rem;color:var(--text-light);letter-spacing:0.1em;text-transform:uppercase;">Organic Products</div>
+        </div>
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--rose-gold);">⭐ 4.9</div>
+          <div style="font-size:0.7rem;color:var(--text-light);letter-spacing:0.1em;text-transform:uppercase;">Client Rating</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-img-grid reveal">
+      <div class="about-img about-img-tall" style="background-image:url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80');height:350px;"></div>
+      <div class="about-img" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&q=80');height:165px;"></div>
+      <div class="about-img" style="background-image:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=400&q=80');height:165px;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team-section" id="team">
+  <div class="text-center reveal">
+    <div class="section-label">Meet the Artists</div>
+    <h2 class="section-title">Our <em>Expert</em> Team</h2>
+    <p class="section-sub">Each stylist brings a unique set of international certifications and genuine artistry to every appointment.</p>
+  </div>
+  <div class="team-grid" id="teamGrid"></div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="services-header reveal">
+    <div>
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">Premium <em>Services</em></h2>
+    </div>
+    <p style="font-size:0.82rem;color:var(--text-mid);max-width:300px;line-height:1.7;">Each service is a carefully crafted experience designed to make you feel extraordinary.</p>
+  </div>
+  <div class="services-grid" id="servicesGrid"></div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section class="booking-section" id="booking">
+  <div class="booking-grid">
+    <div class="booking-info reveal">
+      <div class="section-label">Appointments</div>
+      <h2 class="section-title">Book Your <em>Experience</em></h2>
+      <p class="section-sub">Reserve your luxury beauty session online in minutes. Same-day appointments available for select services.</p>
+      <div class="booking-features">
+        <div class="booking-feature">
+          <div class="booking-feature-icon">📅</div>
+          <span>Flexible scheduling — 7 days a week, 8AM to 8PM</span>
+        </div>
+        <div class="booking-feature">
+          <div class="booking-feature-icon">👩‍🎨</div>
+          <span>Choose your preferred stylist or let us recommend</span>
+        </div>
+        <div class="booking-feature">
+          <div class="booking-feature-icon">📲</div>
+          <span>SMS & WhatsApp confirmation within minutes</span>
+        </div>
+        <div class="booking-feature">
+          <div class="booking-feature-icon">✦</div>
+          <span>Earn loyalty points with every appointment</span>
+        </div>
+      </div>
+    </div>
+    <div class="booking-form reveal">
+      <div class="form-title">Reserve Your Session</div>
+      <div class="form-group">
+        <label class="form-label">Service</label>
+        <select class="form-select" id="bookService">
+          <option value="">Select a service...</option>
+          <option>Hair Styling — from UGX 80,000</option>
+          <option>Braiding — from UGX 60,000</option>
+          <option>Makeup — from UGX 100,000</option>
+          <option>Nails & Pedicure — from UGX 50,000</option>
+          <option>Facial — from UGX 90,000</option>
+          <option>Waxing — from UGX 40,000</option>
+          <option>Massage Therapy — from UGX 120,000</option>
+          <option>Bridal Package — from UGX 350,000</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Preferred Stylist</label>
+        <select class="form-select">
+          <option>No preference</option>
+          <option>Amara Nalwoga — Hair Specialist</option>
+          <option>Zara Nakato — Makeup Artist</option>
+          <option>Lydia Achieng — Skincare Therapist</option>
+          <option>Emmanuel Ssali — Nail Artist</option>
+        </select>
+      </div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">Date</label>
+          <input type="date" class="form-input" id="bookDate">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Available Times</label>
+          <div class="time-slots" id="timeSlots">
+            <div class="time-slot unavailable">9:00 AM</div>
+            <div class="time-slot selected" onclick="selectTime(this)">10:00 AM</div>
+            <div class="time-slot" onclick="selectTime(this)">11:00 AM</div>
+            <div class="time-slot unavailable">12:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this)">2:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this)">3:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this)">4:00 PM</div>
+            <div class="time-slot unavailable">5:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this)">6:00 PM</div>
+          </div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">First Name</label>
+          <input type="text" class="form-input" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone</label>
+          <input type="tel" class="form-input" placeholder="+256 700 000000">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Notes (Optional)</label>
+        <input type="text" class="form-input" placeholder="Any special requests or preferences?">
+      </div>
+      <button class="btn-book" onclick="confirmBooking()">✦ Confirm Appointment</button>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="shop-section" id="shop">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="section-label">Beauty Store</div>
+      <h2 class="section-title">Shop <em>Premium</em> Products</h2>
+      <p class="section-sub">Curated luxury beauty products used by our professionals, now available for home delivery.</p>
+    </div>
+    <div class="shop-filters reveal" style="justify-content:center;margin-top:2rem;">
+      <button class="filter-btn active" onclick="filterProducts(this,'all')">All Products</button>
+      <button class="filter-btn" onclick="filterProducts(this,'hair')">Hair Care</button>
+      <button class="filter-btn" onclick="filterProducts(this,'skin')">Skin Care</button>
+      <button class="filter-btn" onclick="filterProducts(this,'makeup')">Makeup</button>
+      <button class="filter-btn" onclick="filterProducts(this,'wigs')">Wigs</button>
+      <button class="filter-btn" onclick="filterProducts(this,'nails')">Nails</button>
+      <button class="filter-btn" onclick="filterProducts(this,'spa')">Spa</button>
+    </div>
+    <div class="products-grid" id="productsGrid" style="margin-top:2.5rem;"></div>
+  </div>
+</section>
+
+<!-- LOYALTY -->
+<section class="loyalty-section" id="loyalty">
+  <div class="text-center reveal">
+    <div class="section-label">Rewards Program</div>
+    <h2 class="section-title">The LUMIÈRE <em>Loyalty</em> Club</h2>
+    <p class="section-sub">Every visit, every purchase earns you points toward exclusive rewards and experiences.</p>
+  </div>
+  <div class="loyalty-card reveal">
+    <div class="loyalty-title">✦ Members Club</div>
+    <div class="loyalty-sub">Join thousands of radiant women enjoying exclusive perks</div>
+    <div class="loyalty-tiers" id="loyaltyTiers"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="text-center reveal">
+    <div class="section-label">Our Work</div>
+    <h2 class="section-title">Beauty <em>Transformations</em></h2>
+    <p class="section-sub">Every client leaves looking and feeling extraordinary. Browse our latest work.</p>
+  </div>
+  <div class="gallery-grid" style="margin-top:3rem;" id="galleryGrid"></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="text-center reveal">
+    <div class="section-label">Client Love</div>
+    <h2 class="section-title">What Our <em>Clients</em> Say</h2>
+  </div>
+  <div class="testimonials-wrapper reveal">
+    <div class="testimonials-track" id="testiTrack"></div>
+  </div>
+  <div class="testi-controls">
+    <button class="testi-btn" onclick="moveTestimonials(-1)">←</button>
+    <button class="testi-btn" onclick="moveTestimonials(1)">→</button>
+  </div>
+</section>
+
+<!-- BEAUTY QUIZ -->
+<section class="quiz-section" id="quiz">
+  <div class="text-center reveal">
+    <div class="section-label">Personalize Your Routine</div>
+    <h2 class="section-title">Find Your <em>Perfect</em> Products</h2>
+    <p class="section-sub">Answer 3 quick questions and we'll recommend the ideal products for your unique beauty needs.</p>
+  </div>
+  <div class="quiz-card reveal">
+    <div class="quiz-progress"><div class="quiz-progress-fill" id="quizProgress" style="width:0%"></div></div>
+    <div class="quiz-step active" id="quiz0">
+      <div class="quiz-question">What's your skin type?</div>
+      <div class="quiz-sub">This helps us recommend the right formulas for you</div>
+      <div class="quiz-options">
+        <div class="quiz-option" onclick="quizSelect(this,'skin','Oily')">💧 Oily skin</div>
+        <div class="quiz-option" onclick="quizSelect(this,'skin','Dry')">🌵 Dry skin</div>
+        <div class="quiz-option" onclick="quizSelect(this,'skin','Combination')">⚖️ Combination</div>
+        <div class="quiz-option" onclick="quizSelect(this,'skin','Sensitive')">🌸 Sensitive</div>
+      </div>
+    </div>
+    <div class="quiz-step" id="quiz1">
+      <div class="quiz-question">What's your main beauty goal?</div>
+      <div class="quiz-sub">We'll tailor your product suggestions accordingly</div>
+      <div class="quiz-options">
+        <div class="quiz-option" onclick="quizSelect(this,'goal','Glow')">✨ Radiant glow</div>
+        <div class="quiz-option" onclick="quizSelect(this,'goal','AntiAge')">⏱️ Anti-aging</div>
+        <div class="quiz-option" onclick="quizSelect(this,'goal','Hydration')">💦 Deep hydration</div>
+        <div class="quiz-option" onclick="quizSelect(this,'goal','Brightening')">🌟 Brightening</div>
+      </div>
+    </div>
+    <div class="quiz-step" id="quiz2">
+      <div class="quiz-question">What's your hair texture?</div>
+      <div class="quiz-sub">We'll find the perfect hair care matches</div>
+      <div class="quiz-options">
+        <div class="quiz-option" onclick="quizSelect(this,'hair','Natural')">🌿 Natural & coily</div>
+        <div class="quiz-option" onclick="quizSelect(this,'hair','Relaxed')">💫 Relaxed/treated</div>
+        <div class="quiz-option" onclick="quizSelect(this,'hair','Wavy')">🌊 Wavy & curly</div>
+        <div class="quiz-option" onclick="quizSelect(this,'hair','Straight')">📏 Straight</div>
+      </div>
+    </div>
+    <div class="quiz-step" id="quiz3">
+      <div class="quiz-result">
+        <div style="font-size:3rem;margin-bottom:1rem;">🎁</div>
+        <div class="quiz-result-title">Your Perfect Match!</div>
+        <p style="font-size:0.82rem;color:var(--text-mid);margin-bottom:1.5rem;" id="quizResultText">Based on your answers, we recommend:</p>
+        <div class="quiz-products-mini" id="quizProducts"></div>
+        <button class="btn-primary" onclick="showNotification('✦ Your personalized kit has been added to cart!')" style="margin:0 auto;">Add Recommended Kit to Cart</button>
+      </div>
+    </div>
+    <div class="quiz-nav" id="quizNav">
+      <button class="quiz-next" onclick="quizNext()">Continue →</button>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-section" id="blog">
+  <div class="text-center reveal">
+    <div class="section-label">Beauty Tips & Trends</div>
+    <h2 class="section-title">The LUMIÈRE <em>Journal</em></h2>
+    <p class="section-sub">Expert advice, tutorials, and inspiration from our team of beauty professionals.</p>
+  </div>
+  <div class="blog-grid" id="blogGrid"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <div class="section-label">Get in Touch</div>
+      <h2 class="section-title">Visit Our <em>Salon</em></h2>
+      <div class="contact-details">
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-text-label">Location</div>
+            <div class="contact-text-val">Plot 45, Kampala Road, Kampala, Uganda</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-text-label">Phone</div>
+            <div class="contact-text-val">+256 700 LUMIÈRE (+256 700 586347)</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-text-label">Email</div>
+            <div class="contact-text-val">hello@lumieresalon.ug</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">💬</div>
+          <div>
+            <div class="contact-text-label">WhatsApp</div>
+            <div class="contact-text-val">+256 700 586347</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-hours">
+        <div class="contact-hours-title">Opening Hours</div>
+        <div class="hours-row"><span>Monday – Friday</span><span>8:00 AM – 8:00 PM</span></div>
+        <div class="hours-row"><span>Saturday</span><span>8:00 AM – 7:00 PM</span></div>
+        <div class="hours-row"><span>Sunday</span><span>10:00 AM – 5:00 PM</span></div>
+        <div style="margin-top:0.8rem;font-size:0.75rem;color:var(--gold);">✦ Same-day bookings available until 4PM</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="contact-form-wrapper">
+        <div class="contact-form-title">Send a Message</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+          <input type="text" class="contact-input" placeholder="First Name">
+          <input type="text" class="contact-input" placeholder="Last Name">
+        </div>
+        <input type="email" class="contact-input" placeholder="Email Address">
+        <input type="tel" class="contact-input" placeholder="Phone Number">
+        <select class="contact-input">
+          <option value="">Subject...</option>
+          <option>Booking Enquiry</option>
+          <option>Product Question</option>
+          <option>Bridal Package</option>
+          <option>Corporate Booking</option>
+          <option>Other</option>
+        </select>
+        <textarea class="contact-input contact-textarea" placeholder="Your message..."></textarea>
+        <button class="btn-contact" onclick="showNotification('✦ Message sent! We will reply within 24 hours.')">Send Message ✦</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name"><a href="admin-website/admin.html" style="color:inherit;text-decoration:none;">LUMIÈRE</a></div>
+      <div class="footer-admin-commands" style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.9rem;font-size:0.9rem;">
+        <a href="admin-website/admin.html" style="padding:0.35rem 0.9rem;border-radius:999px;border:1px solid rgba(255,255,255,0.35);color:#fff;text-decoration:none;background:rgba(255,255,255,0.08);">LUMIÈRE</a>
+        <a href="admin-website/admin.html" style="padding:0.35rem 0.9rem;border-radius:999px;border:1px solid rgba(255,255,255,0.35);color:#fff;text-decoration:none;background:rgba(255,255,255,0.08);">ADMIN</a>
+        <a href="admin-website/admin.html" style="padding:0.35rem 0.9rem;border-radius:999px;border:1px solid rgba(255,255,255,0.35);color:#fff;text-decoration:none;background:rgba(255,255,255,0.08);">OPEN</a>
+      </div>
+      <div class="footer-brand-tagline">Where Beauty Meets Luxury</div>
+      <p class="footer-desc">Kampala's premier luxury beauty salon and spa. We craft unforgettable beauty experiences with expert care and premium products.</p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social">📘</a>
+        <a href="#" class="footer-social">📸</a>
+        <a href="#" class="footer-social">🎵</a>
+        <a href="#" class="footer-social">▶️</a>
+        <a href="#" class="footer-social">🐦</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#">Hair Styling</a></li>
+        <li><a href="#">Braiding</a></li>
+        <li><a href="#">Makeup</a></li>
+        <li><a href="#">Facials & Skin</a></li>
+        <li><a href="#">Massage Therapy</a></li>
+        <li><a href="#">Bridal Packages</a></li>
+        <li><a href="#">Nail Art</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Newsletter</div>
+      <p style="font-size:0.8rem;color:rgba(255,255,255,0.4);margin-bottom:1rem;line-height:1.6;">Subscribe for exclusive offers, beauty tips, and new arrivals.</p>
+      <div class="newsletter-input-wrap">
+        <input type="email" class="newsletter-input" placeholder="Your email...">
+        <button class="newsletter-btn" onclick="showNotification('✦ Welcome to the LUMIÈRE family!')">Join</button>
+      </div>
+      <div style="margin-top:2rem;">
+        <div class="footer-col-title">Payment Methods</div>
+        <p style="font-size:0.78rem;color:rgba(255,255,255,0.4);">💳 Visa · Mastercard · MTN MoMo · Airtel Money · PayPal</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-text">© 2025 LUMIÈRE Beauty & Spa. All rights reserved. Made in Kampala 🇺🇬</div>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Cookie Policy</a>
+      <a href="#">Refund Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCartOnOutside(event)">
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <div class="cart-title">Your Cart ✦</div>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer" id="cartFooter"></div>
+  </div>
+</div>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="bookingModal">
+  <div class="modal-box">
+    <div class="modal-close" onclick="closeModal('bookingModal')">✕</div>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- CUSTOMER DASHBOARD -->
+<div class="customer-dashboard" id="customerDashboard">
+  <div class="customer-dash-header">
+    <div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--gold);letter-spacing:0.2em;">LUMIÈRE</div>
+      <div style="font-size:0.65rem;color:rgba(255,255,255,0.4);letter-spacing:0.3em;text-transform:uppercase;">Member Portal</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:1rem;">
+      <div style="text-align:right;color:var(--white);">
+        <div style="font-size:0.85rem;font-weight:500;">Amara Nalwoga</div>
+        <div style="font-size:0.7rem;color:var(--gold);">💎 Diamond Member · 6,240 pts</div>
+      </div>
+      <button class="dashboard-close-btn" onclick="closeDashboard('customerDashboard')">✕ Close</button>
+    </div>
+  </div>
+  <div class="customer-dash-nav">
+    <div class="dash-nav-item active" onclick="setCustPage(this,'overview')">Overview</div>
+    <div class="dash-nav-item" onclick="setCustPage(this,'orders')">Orders</div>
+    <div class="dash-nav-item" onclick="setCustPage(this,'bookings')">Appointments</div>
+    <div class="dash-nav-item" onclick="setCustPage(this,'wishlist')">Wishlist</div>
+    <div class="dash-nav-item" onclick="setCustPage(this,'rewards')">Rewards</div>
+    <div class="dash-nav-item" onclick="setCustPage(this,'profile')">Profile</div>
+  </div>
+  <div class="customer-dash-body" id="customerDashBody"></div>
+</div>
+
+<!-- FLOATING BUTTONS -->
+<div class="floating-btns">
+  <div class="fab fab-whatsapp" title="WhatsApp" onclick="showNotification('Opening WhatsApp...')">💬</div>
+  <div class="fab fab-booking" title="Book Now" onclick="openBooking()">📅</div>
+</div>
+
+<!-- CHATBOT -->
+<div class="chatbot-bubble" id="chatbot">
+  <div class="chatbot-window" id="chatWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-avatar">✨</div>
+      <div>
+        <div class="chatbot-name">Lumina AI</div>
+        <div class="chatbot-status">Your beauty assistant</div>
+      </div>
+    </div>
+    <div class="chatbot-msgs" id="chatMsgs">
+      <div class="chat-msg bot">Hello gorgeous! 💄 How can I help you today? I can assist with bookings, products, or beauty advice!</div>
+    </div>
+    <div class="chatbot-input-row">
+      <input class="chatbot-input" id="chatInput" placeholder="Ask me anything..." onkeydown="if(event.key==='Enter')sendChat()">
+      <div class="chatbot-send" onclick="sendChat()">➤</div>
+    </div>
+  </div>
+  <div class="chatbot-toggle" onclick="toggleChat()">✨</div>
+</div>
+
+<!-- BACK TO TOP -->
+<div class="back-to-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+
+<script>
+// ===== DATA =====
+let services=[
+{name:"Hair Styling",desc:"From sleek blowouts to elaborate updos, our stylists transform your hair with precision and artistry.",price:"UGX 80,000",duration:"60–120 min",badge:"Popular",img:"https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&q=80",color:"#E8D5C4"},
+{name:"Braiding",desc:"Authentic African braiding styles — knotless, box braids, cornrows, and more using premium hair.",price:"UGX 60,000",duration:"90–240 min",badge:"Trending",img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&q=80",color:"#D4C5B0"},
+{name:"Makeup",desc:"Flawless application for every occasion from natural glam to full editorial looks by our certified MUAs.",price:"UGX 100,000",duration:"45–90 min",badge:"",img:"https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=400&q=80",color:"#F0DDD5"},
+{name:"Nails & Pedicure",desc:"Gel extensions, acrylics, nail art, spa pedicures — every detail perfected for you.",price:"UGX 50,000",duration:"45–75 min",badge:"",img:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80",color:"#E8D0C8"},
+{name:"Luxury Facial",desc:"Customized facial treatments targeting your skin concerns using top-tier clinical-grade products.",price:"UGX 90,000",duration:"60–90 min",badge:"Best Seller",img:"https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=80",color:"#F5ECD7"},
+{name:"Waxing",desc:"Smooth, long-lasting hair removal with premium hot and strip waxes, gentle on sensitive skin.",price:"UGX 40,000",duration:"30–60 min",badge:"",img:"https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400&q=80",color:"#EDD8CC"},
+{name:"Massage Therapy",desc:"Therapeutic and relaxation massages including deep tissue, Swedish, hot stone, and aromatherapy.",price:"UGX 120,000",duration:"60–90 min",badge:"Luxe",img:"https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=400&q=80",color:"#E0CDB8"},
+{name:"Bridal Packages",desc:"Complete bridal beauty preparation — hair, makeup, skincare, and nails for the most important day.",price:"UGX 350,000",duration:"4–8 hours",badge:"Premium",img:"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80",color:"#FAF0E6"},
+{name:"Skin Treatments",desc:"Advanced skin care including chemical peels, microdermabrasion, and brightening treatments.",price:"UGX 150,000",duration:"60–120 min",badge:"New",img:"https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=400&q=80",color:"#ECD5C5"}
+];
+
+let products=[
+{name:"Argan Oil Hair Serum",brand:"LUMIÈRE Pro",category:"hair",price:85000,oldPrice:110000,rating:5,reviews:124,img:"https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=300&q=80",badge:"sale",stock:24},
+{name:"24K Gold Face Cream",brand:"LUMIÈRE Skin",category:"skin",price:145000,oldPrice:null,rating:5,reviews:87,img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=300&q=80",badge:"new",stock:18},
+{name:"Matte Lip Kit Collection",brand:"LUMIÈRE Color",category:"makeup",price:65000,oldPrice:80000,rating:4,reviews:203,img:"https://images.unsplash.com/photo-1586495777744-4e6232bf2007?w=300&q=80",badge:"sale",stock:45},
+{name:"HD Lace Front Wig",brand:"LUMIÈRE Hair",category:"wigs",price:380000,oldPrice:null,rating:5,reviews:56,img:"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=300&q=80",badge:"new",stock:8},
+{name:"Brightening Vitamin C Serum",brand:"LUMIÈRE Skin",category:"skin",price:95000,oldPrice:null,rating:4,reviews:178,img:"https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=300&q=80",badge:"",stock:31},
+{name:"Nail Gel Kit Pro",brand:"LUMIÈRE Nails",category:"nails",price:55000,oldPrice:70000,rating:4,reviews:92,img:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=300&q=80",badge:"sale",stock:27},
+{name:"Rose Quartz Body Scrub",brand:"LUMIÈRE Spa",category:"spa",price:72000,oldPrice:null,rating:5,reviews:64,img:"https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=300&q=80",badge:"new",stock:19},
+{name:"Curl Defining Cream",brand:"LUMIÈRE Pro",category:"hair",price:48000,oldPrice:null,rating:4,reviews:145,img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=300&q=80",badge:"",stock:52}
+];
+
+const defaultTeam=[
+{id:"EMP001",name:"Amara Nalwoga",role:"Senior Stylist & Founder",specialization:"10+ years of international hair artistry. Certified in Paris & London.",photo:"https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=200&q=80",status:"active"},
+{id:"EMP002",name:"Zara Nakato",role:"Bridal Makeup Specialist",specialization:"Master of flawless bridal looks. 200+ weddings completed across East Africa.",photo:"https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",status:"active"},
+{id:"EMP003",name:"Lydia Achieng",role:"Skincare & Spa Therapist",specialization:"Licensed aesthetician specializing in African skin tones and advanced facials.",photo:"https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80",status:"active"},
+{id:"EMP004",name:"Emmanuel Ssali",role:"Nail Art Director",specialization:"Award-winning nail technician with expertise in 3D art and gel extensions.",photo:"https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80",status:"active"}
+];
+
+let teamMembers=[...defaultTeam];
+
+const testimonials=[
+{name:"Precious Namukasa",role:"Regular Client",text:"LUMIÈRE completely transformed my look! Amara gave me the most beautiful balayage and I've never felt more confident. The experience was truly 5-star from start to finish.",stars:5,avatar:"https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80"},
+{name:"Brenda Atuhaire",role:"Bridal Client",text:"I cried happy tears when I saw my bridal look. Zara is an absolute artist — she made me look ethereal. Every detail was perfection. My guests couldn't stop complimenting me.",stars:5,avatar:"https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80"},
+{name:"Sarah Okonkwo",role:"Loyalty Member",text:"I have been coming here for 3 years and the consistency is unmatched. The products they recommend actually work and the ambiance is always so relaxing. Truly a luxury experience.",stars:5,avatar:"https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80"},
+{name:"Grace Akello",role:"First-time Visitor",text:"Walked in nervous about trying a new salon and left completely in love! The facial Lydia gave me cleared my skin in a week. I'm officially a LUMIÈRE woman forever.",stars:5,avatar:"https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100&q=80"},
+{name:"Diane Nkirote",role:"Diamond Member",text:"The loyalty program is amazing — I've earned so many free treatments. The team knows me by name, knows my preferences, and always delivers something even better than I imagined.",stars:5,avatar:"https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=100&q=80"}
+];
+
+const blogPosts=[
+{title:"The Ultimate Guide to Protective Styling for Natural Hair",category:"Hair Care",excerpt:"Discover how to maintain length retention while keeping your natural hair healthy and vibrant through every season.",date:"Dec 12, 2025",readTime:"5 min read",img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&q=80"},
+{title:"5 Skincare Ingredients That Work Wonders on Melanin-Rich Skin",category:"Skin Care",excerpt:"Not all skincare is created equal. Our expert Lydia breaks down the ingredients that deliver real results for deeper skin tones.",date:"Dec 8, 2025",readTime:"7 min read",img:"https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=80"},
+{title:"Your Perfect Bridal Beauty Timeline: 6 Months to Wedding Day",category:"Bridal",excerpt:"A step-by-step guide to preparing your skin, hair, and nails for the most beautiful day of your life. Start here.",date:"Dec 3, 2025",readTime:"10 min read",img:"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80"}
+];
+
+let loyaltyPlans=[
+{id:"PLAN001",icon:"🌸",name:"Rose",price:"Free",points:"0 – 999 points",perks:["5% off services","Birthday treat","Early booking access"]},
+{id:"PLAN002",icon:"✨",name:"Gold",price:"UGX 50,000 / year",points:"1,000 – 4,999 points",perks:["15% off services","Free monthly facial","Priority styling","Product discounts"]},
+{id:"PLAN003",icon:"👑",name:"Diamond",price:"UGX 120,000 / year",points:"5,000+ points",perks:["25% off everything","VIP lounge access","Personal stylist","Quarterly gift box","Complimentary champagne"],featured:true}
+];
+
+let galleryImgs=[
+{h:280,img:"https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&q=80"},
+{h:200,img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=300&q=80"},
+{h:320,img:"https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=300&q=80"},
+{h:250,img:"https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=400&q=80"},
+{h:200,img:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=300&q=80"},
+{h:280,img:"https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80"},
+{h:220,img:"https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=300&q=80"},
+{h:300,img:"https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=300&q=80"}
+];
+
+// ===== STATE =====
+let cart=[];
+let currentFilter='all';
+let testiIndex=0;
+let quizStep=0;
+let quizAnswers={};
+let custPage='overview';
+let isDark=false;
+
+// ===== INIT =====
+window.onload=function(){
+  loadAdminManagedContent();
+  createPetals();
+  setTimeout(()=>{document.getElementById('loader').classList.add('hide');},2500);
+  renderServices();
+  renderTeam();
+  renderProducts('all');
+  renderLoyaltyPlans();
+  renderTestimonials();
+  renderGallery();
+  renderBlog();
+  setupSlider();
+  setupScrollReveal();
+  setupCounter();
+  setCustPageContent('overview');
+  updateCart();
+  const today=new Date();
+  const d=document.getElementById('bookDate');
+  if(d)d.value=today.toISOString().split('T')[0];
+};
+
+window.addEventListener('storage', function(event){
+  if(event.key==='lumierAdminData'){
+    loadAdminManagedContent();
+    renderTeam();
+    renderServices();
+    renderProducts(currentFilter);
+    renderLoyaltyPlans();
+    renderGallery();
+  }
+});
+
+function loadAdminManagedContent(){
+  const saved=localStorage.getItem('lumierAdminData');
+  if(!saved)return;
+  try{
+    const data=JSON.parse(saved);
+    if(Array.isArray(data.products)&&data.products.length){
+      products=data.products.map((p,i)=>({
+        id:p.id||`PROD${String(i+1).padStart(3,'0')}`,
+        name:p.name||'Untitled Product',
+        brand:p.brand||'LUMIÈRE',
+        category:p.category||'hair',
+        price:Number(p.price)||0,
+        oldPrice:p.oldPrice?Number(p.oldPrice):null,
+        rating:Number(p.rating)||5,
+        reviews:Number(p.reviews)||0,
+        img:p.img||p.image||'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=300&q=80',
+        badge:p.badge||'',
+        stock:Number(p.stock)||0,
+        description:p.description||''
+      }));
+    }
+    if(Array.isArray(data.employees)&&data.employees.length){
+      teamMembers=data.employees
+        .filter(member=>member.status!=='inactive')
+        .map((member,i)=>({
+          id:member.id||`EMP${String(i+1).padStart(3,'0')}`,
+          name:member.name||'Team Member',
+          role:member.role||'Beauty Specialist',
+          specialization:member.specialization||member.bio||'Expert beauty care and styling.',
+          photo:member.photo||member.img||'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=200&q=80',
+          status:member.status||'active'
+        }));
+    }
+    if(Array.isArray(data.services)&&data.services.length){
+      services=data.services
+        .filter(service=>service.status!=='inactive')
+        .map((service,i)=>({
+          id:service.id||`SERV${String(i+1).padStart(3,'0')}`,
+          name:service.name||'Premium Service',
+          desc:service.desc||service.description||'Luxury beauty service.',
+          price:service.price||'UGX 0',
+          duration:service.duration||'60 min',
+          badge:service.badge||'',
+          img:service.img||service.image||'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&q=80',
+          color:service.color||'#F5ECD7',
+          status:service.status||'active'
+        }));
+    }
+    if(Array.isArray(data.gallery)&&data.gallery.length){
+      galleryImgs=data.gallery
+        .filter(item=>item.status!=='inactive')
+        .map((item,i)=>({
+          id:item.id||`GAL${String(i+1).padStart(3,'0')}`,
+          img:item.img||item.image||'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&q=80',
+          h:Number(item.h||item.height)||260,
+          title:item.title||'Gallery image',
+          status:item.status||'active'
+        }));
+    }
+    if(Array.isArray(data.loyaltyPlans)&&data.loyaltyPlans.length){
+      loyaltyPlans=data.loyaltyPlans.map((plan,i)=>({
+        id:plan.id||`PLAN${String(i+1).padStart(3,'0')}`,
+        icon:plan.icon||'✦',
+        name:plan.name||'Member Plan',
+        price:plan.price||'Free',
+        points:plan.points||'0 points',
+        perks:Array.isArray(plan.perks)?plan.perks:String(plan.perks||'').split('\n').filter(Boolean),
+        featured:!!plan.featured
+      }));
+    }
+  }catch(error){
+    console.warn('Unable to load admin-managed content:',error);
+  }
+}
+
+// LOADER PETALS
+function createPetals(){
+  const c=document.getElementById('loaderPetals');
+  for(let i=0;i<12;i++){
+    const p=document.createElement('div');
+    p.className='petal';
+    p.style.cssText=`left:${Math.random()*100}%;animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*3}s;`;
+    c.appendChild(p);
+  }
+}
+
+// NAVBAR SCROLL
+window.addEventListener('scroll',()=>{
+  const nav=document.getElementById('navbar');
+  const top=document.getElementById('backTop');
+  if(window.scrollY>80){nav.classList.add('scrolled');}else{nav.classList.remove('scrolled');}
+  if(window.scrollY>400){top.classList.add('visible');}else{top.classList.remove('visible');}
+});
+
+// HERO SLIDER
+function setupSlider(){
+  const slides=document.querySelectorAll('.hero-slide');
+  const dotsC=document.getElementById('slideDots');
+  slides.forEach((_,i)=>{
+    const d=document.createElement('div');
+    d.className='slide-dot'+(i===0?' active':'');
+    d.onclick=()=>goSlide(i);
+    dotsC.appendChild(d);
+  });
+  let cur=0;
+  setInterval(()=>{cur=(cur+1)%slides.length;goSlide(cur);},5000);
+}
+function goSlide(i){
+  document.querySelectorAll('.hero-slide').forEach((s,j)=>s.classList.toggle('active',j===i));
+  document.querySelectorAll('.slide-dot').forEach((d,j)=>d.classList.toggle('active',j===i));
+}
+
+// SCROLL REVEAL
+function setupScrollReveal(){
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+}
+
+// COUNTER ANIMATION
+function setupCounter(){
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const el=e.target;
+        const target=parseInt(el.dataset.target);
+        let cur=0;
+        const step=target/60;
+        const t=setInterval(()=>{
+          cur=Math.min(cur+step,target);
+          el.textContent=Math.floor(cur).toLocaleString();
+          if(cur>=target)clearInterval(t);
+        },30);
+        obs.unobserve(el);
+      }
+    });
+  },{threshold:0.5});
+  document.querySelectorAll('.counter').forEach(el=>obs.observe(el));
+}
+
+// RENDER SERVICES
+function renderServices(){
+  const g=document.getElementById('servicesGrid');
+  if(!g)return;
+  g.innerHTML=services.map(s=>`
+    <div class="service-card">
+      <div class="service-img" style="background-image:url('${s.img}');background-color:${s.color};">
+        ${s.badge?`<div class="service-badge">${s.badge}</div>`:''}
+      </div>
+      <div class="service-body">
+        <div class="service-name">${s.name}</div>
+        <div class="service-desc">${s.desc}</div>
+        <div class="service-meta">
+          <div>
+            <div class="service-price">${s.price}</div>
+            <div class="service-duration">⏱ ${s.duration}</div>
+          </div>
+          <button class="service-book-btn" onclick="openBookingFor('${s.name}')">Book Now</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// RENDER TEAM
+function renderTeam(){
+  const g=document.getElementById('teamGrid');
+  if(!g)return;
+  g.innerHTML=teamMembers.map(member=>`
+    <div class="team-card reveal">
+      <div class="team-photo" style="background-image:url('${member.photo}')" aria-label="${member.name}"></div>
+      <div class="team-name">${member.name}</div>
+      <div class="team-role">${member.role}</div>
+      <div class="team-bio">${member.specialization}</div>
+    </div>
+  `).join('');
+  const bookingSelect=document.getElementById('bookService');
+  if(bookingSelect){
+    bookingSelect.innerHTML='<option value="">Select a service...</option>'+services.map(s=>`<option>${s.name} — from ${s.price}</option>`).join('');
+  }
+}
+
+function renderLoyaltyPlans(){
+  const g=document.getElementById('loyaltyTiers');
+  if(!g)return;
+  g.innerHTML=loyaltyPlans.map(plan=>`
+    <div class="tier-card"${plan.featured?' style="border-color:rgba(212,175,55,0.5);"':''}>
+      <div class="tier-icon">${plan.icon}</div>
+      <div class="tier-name">${plan.name}</div>
+      <div class="tier-price">${plan.price}</div>
+      <div class="tier-points">${plan.points}</div>
+      <ul class="tier-perks">
+        ${plan.perks.map(perk=>`<li>${perk}</li>`).join('')}
+      </ul>
+    </div>
+  `).join('');
+}
+
+// RENDER PRODUCTS
+function renderProducts(cat){
+  const g=document.getElementById('productsGrid');
+  if(!g)return;
+  const filtered=cat==='all'?products:products.filter(p=>p.category===cat);
+  g.innerHTML=filtered.map(p=>`
+    <div class="product-card">
+      <div class="product-img" style="background-image:url('${p.img}');">
+        ${p.badge==='sale'?`<div class="discount-badge">SALE</div>`:''}
+        ${p.badge==='new'?`<div class="new-badge">NEW</div>`:''}
+        <div class="product-actions">
+          <div class="product-action-btn" title="Wishlist" onclick="showNotification('Added to wishlist! ❤️')">♥</div>
+          <div class="product-action-btn" title="Quick view" onclick="showNotification('Quick view coming soon')">👁</div>
+        </div>
+      </div>
+      <div class="product-body">
+        <div class="product-brand">${p.brand}</div>
+        <div class="product-name">${p.name}</div>
+        <div class="product-stars">${'★'.repeat(p.rating)}${'★'.repeat(5-p.rating).split('').map(()=>'<span class="star empty">★</span>').join('')} <span style="font-size:0.7rem;color:var(--text-light);margin-left:4px;">(${p.reviews})</span></div>
+        <div class="product-pricing">
+          <div class="product-price">UGX ${p.price.toLocaleString()}</div>
+          ${p.oldPrice?`<div class="product-old-price">UGX ${p.oldPrice.toLocaleString()}</div>`:''}
+        </div>
+        <button class="product-add-btn" onclick="addToCart('${p.name}',${p.price},'${p.img}')">Add to Cart</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterProducts(btn,cat){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  currentFilter=cat;
+  renderProducts(cat);
+}
+
+// CART
+function addToCart(name,price,img){
+  const existing=cart.find(i=>i.name===name);
+  if(existing){existing.qty++;}
+  else{cart.push({name,price,img,qty:1});}
+  updateCart();
+  showNotification(`✦ "${name}" added to cart!`);
+}
+
+function updateCart(){
+  const badge=document.getElementById('cartBadge');
+  const total=cart.reduce((s,i)=>s+i.qty,0);
+  if(badge)badge.textContent=total;
+  renderCartItems();
+}
+
+function renderCartItems(){
+  const el=document.getElementById('cartItems');
+  const foot=document.getElementById('cartFooter');
+  if(!el)return;
+  if(cart.length===0){
+    el.innerHTML=`<div class="cart-empty"><div class="cart-empty-icon">🛍️</div><div class="cart-empty-text">Your cart is empty</div><p style="font-size:0.78rem;color:var(--text-light);margin-top:0.5rem;">Add some luxurious products!</p></div>`;
+    if(foot)foot.innerHTML='';
+    return;
+  }
+  el.innerHTML=cart.map((item,i)=>`
+    <div class="cart-item">
+      <div class="cart-item-img" style="background-image:url('${item.img}')"></div>
+      <div class="cart-item-info">
+        <div class="cart-item-name">${item.name}</div>
+        <div class="cart-item-price">UGX ${(item.price*item.qty).toLocaleString()}</div>
+        <div class="cart-item-qty">
+          <button class="qty-btn" onclick="changeQty(${i},-1)">−</button>
+          <span class="qty-num">${item.qty}</span>
+          <button class="qty-btn" onclick="changeQty(${i},1)">+</button>
+        </div>
+      </div>
+      <span class="cart-remove" onclick="removeFromCart(${i})">✕</span>
+    </div>
+  `).join('');
+  const subtotal=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  const shipping=subtotal>200000?0:15000;
+  const tax=Math.round(subtotal*0.18);
+  if(foot)foot.innerHTML=`
+    <div class="coupon-row">
+      <input type="text" class="coupon-input" placeholder="Coupon code...">
+      <button class="coupon-btn" onclick="showNotification('✓ Coupon applied! 10% off')">Apply</button>
+    </div>
+    <div class="cart-summary">
+      <div class="cart-row"><span>Subtotal</span><span>UGX ${subtotal.toLocaleString()}</span></div>
+      <div class="cart-row"><span>Shipping</span><span>${shipping===0?'FREE':'UGX '+shipping.toLocaleString()}</span></div>
+      <div class="cart-row"><span>Tax (18%)</span><span>UGX ${tax.toLocaleString()}</span></div>
+      <div class="cart-row total"><span>Total</span><span>UGX ${(subtotal+shipping+tax).toLocaleString()}</span></div>
+    </div>
+    <button class="checkout-btn" onclick="checkout()">Proceed to Checkout →</button>
+  `;
+}
+
+function changeQty(i,d){
+  cart[i].qty=Math.max(1,cart[i].qty+d);
+  updateCart();
+}
+function removeFromCart(i){
+  cart.splice(i,1);
+  updateCart();
+}
+function openCart(){document.getElementById('cartOverlay').classList.add('open');}
+function closeCart(){document.getElementById('cartOverlay').classList.remove('open');}
+function closeCartOnOutside(e){if(e.target===document.getElementById('cartOverlay'))closeCart();}
+
+function checkout(){
+  closeCart();
+  showModal(`
+    <div class="success-icon">🛍️</div>
+    <div class="success-title">Secure Checkout</div>
+    <div class="success-text">Complete your order securely</div>
+    <select class="modal-input"><option>🇺🇬 Uganda (UGX)</option><option>🇰🇪 Kenya (KES)</option><option>🌍 International (USD)</option></select>
+    <input type="text" class="modal-input" placeholder="Delivery address">
+    <input type="text" class="modal-input" placeholder="City">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;margin-bottom:1rem;">
+      <select class="modal-input" style="margin-bottom:0">
+        <option>💳 Card</option>
+        <option>📱 MTN MoMo</option>
+        <option>📱 Airtel Money</option>
+        <option>🌐 PayPal</option>
+      </select>
+      <input type="text" class="modal-input" placeholder="Card / Number" style="margin-bottom:0">
+    </div>
+    <button class="modal-btn" onclick="orderSuccess()">Place Order — UGX ${cart.reduce((s,i)=>s+i.price*i.qty,0).toLocaleString()}</button>
+  `);
+}
+
+function orderSuccess(){
+  const ref='LM'+Date.now().toString().slice(-6);
+  cart=[];
+  updateCart();
+  document.getElementById('modalContent').innerHTML=`
+    <div class="success-icon">✅</div>
+    <div class="success-title">Order Placed!</div>
+    <div class="success-text">Your order has been confirmed. We'll prepare it for delivery.</div>
+    <div class="booking-ref">
+      <div class="booking-ref-label">Order Reference</div>
+      <div class="booking-ref-num">#${ref}</div>
+    </div>
+    <p style="font-size:0.78rem;color:var(--text-mid);text-align:center;margin-bottom:1.5rem;">Track your order in your customer dashboard or via SMS confirmation.</p>
+    <button class="modal-btn" onclick="closeModal('bookingModal')">Continue Shopping</button>
+  `;
+}
+
+// BOOKING
+function openBooking(){
+  openBookingFor('');
+}
+function openBookingFor(service){
+  window.location.href='#booking';
+  if(service){
+    const sel=document.getElementById('bookService');
+    if(sel){
+      for(let o of sel.options){if(o.text.startsWith(service)){sel.value=o.value;break;}}
+    }
+  }
+}
+
+function selectTime(el){
+  if(el.classList.contains('unavailable'))return;
+  document.querySelectorAll('.time-slot').forEach(t=>t.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+function confirmBooking(){
+  const service=document.getElementById('bookService')?.value;
+  if(!service){showNotification('⚠ Please select a service');return;}
+  const ref='BK'+Date.now().toString().slice(-6);
+  showModal(`
+    <div class="success-icon">🎉</div>
+    <div class="success-title">Booking Confirmed!</div>
+    <div class="success-text">Your appointment has been submitted for approval. You'll receive confirmation via SMS and WhatsApp within minutes.</div>
+    <div class="booking-ref">
+      <div class="booking-ref-label">Booking Reference</div>
+      <div class="booking-ref-num">#${ref}</div>
+    </div>
+    <div style="background:var(--champagne);border-radius:12px;padding:1rem;margin-bottom:1.5rem;font-size:0.82rem;color:var(--text-mid);">
+      <div>📋 ${service}</div>
+      <div style="margin-top:0.3rem;">📅 ${document.getElementById('bookDate')?.value||'Date selected'}</div>
+      <div style="margin-top:0.3rem;">⏰ ${document.querySelector('.time-slot.selected')?.textContent||'Time selected'}</div>
+    </div>
+    <button class="modal-btn" onclick="closeModal('bookingModal')">Done — See You Soon! ✦</button>
+  `);
+}
+
+// TESTIMONIALS
+function renderTestimonials(){
+  const t=document.getElementById('testiTrack');
+  if(!t)return;
+  t.innerHTML=testimonials.map(te=>`
+    <div class="testimonial-card">
+      <div class="testimonial-quote">${te.text}</div>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar" style="background-image:url('${te.avatar}')"></div>
+        <div>
+          <div class="testimonial-name">${te.name}</div>
+          <div class="testimonial-role">${te.role}</div>
+          <div class="testimonial-stars">${'★'.repeat(te.stars)}</div>
+          <div class="testimonial-verified">✓ Verified Client</div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function moveTestimonials(dir){
+  testiIndex=Math.max(0,Math.min(testimonials.length-3,testiIndex+dir));
+  const t=document.getElementById('testiTrack');
+  if(t)t.style.transform=`translateX(-${testiIndex*(100/3+1.5)}%)`;
+}
+
+// GALLERY
+function renderGallery(){
+  const g=document.getElementById('galleryGrid');
+  if(!g)return;
+  g.innerHTML=galleryImgs.map(item=>`
+    <div class="gallery-item" onclick="showNotification('View full gallery coming soon ✨')">
+      <img src="${item.img}" style="height:${item.h}px;width:100%;object-fit:cover;" loading="lazy" alt="Gallery">
+      <div class="gallery-overlay"><div class="gallery-overlay-icon">🔍</div></div>
+    </div>
+  `).join('');
+}
+
+// BLOG
+function renderBlog(){
+  const g=document.getElementById('blogGrid');
+  if(!g)return;
+  g.innerHTML=blogPosts.map(p=>`
+    <div class="blog-card" onclick="showNotification('Full blog coming soon ✦')">
+      <div class="blog-img" style="background-image:url('${p.img}');background-size:cover;"></div>
+      <div class="blog-body">
+        <div class="blog-category">${p.category}</div>
+        <div class="blog-title">${p.title}</div>
+        <div class="blog-excerpt">${p.excerpt}</div>
+        <div class="blog-meta">
+          <span>${p.date}</span>
+          <span class="blog-meta-dot"></span>
+          <span>${p.readTime}</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// QUIZ
+function quizSelect(el,key,val){
+  el.closest('.quiz-options').querySelectorAll('.quiz-option').forEach(o=>o.classList.remove('selected'));
+  el.classList.add('selected');
+  quizAnswers[key]=val;
+}
+
+function quizNext(){
+  if(quizStep<2){
+    document.getElementById('quiz'+quizStep).classList.remove('active');
+    quizStep++;
+    document.getElementById('quiz'+quizStep).classList.add('active');
+    document.getElementById('quizProgress').style.width=((quizStep/3)*100)+'%';
+    if(quizStep===2)document.getElementById('quizNav').querySelector('.quiz-next').textContent='See My Results →';
+  } else {
+    document.getElementById('quiz'+quizStep).classList.remove('active');
+    document.getElementById('quiz3').classList.add('active');
+    document.getElementById('quizProgress').style.width='100%';
+    document.getElementById('quizNav').style.display='none';
+    const recs=['24K Gold Face Cream','Argan Oil Hair Serum','Rose Quartz Body Scrub'];
+    document.getElementById('quizResultText').textContent=`Based on your ${quizAnswers.skin||'skin'} skin and ${quizAnswers.goal||'beauty'} goals:`;
+    document.getElementById('quizProducts').innerHTML=recs.map(r=>`<div class="quiz-prod-mini"><div style="font-size:1.5rem;margin-bottom:0.5rem;">✨</div><div style="font-size:0.78rem;font-weight:500;color:var(--text-dark);">${r}</div></div>`).join('');
+  }
+}
+
+// CUSTOMER DASHBOARD
+function setCustPage(item,page){
+  document.querySelectorAll('.dash-nav-item').forEach(i=>i.classList.remove('active'));
+  item.classList.add('active');
+  custPage=page;
+  setCustPageContent(page);
+}
+function setCustPageContent(page){
+  const b=document.getElementById('customerDashBody');
+  if(!b)return;
+  const pages={
+    overview:`
+      <div class="customer-welcome">Welcome back, Amara ✦</div>
+      <div class="customer-sub">Diamond Member · 6,240 points · 3 upcoming appointments</div>
+      <div class="customer-stats">
+        <div class="c-stat"><div class="c-stat-num">24</div><div class="c-stat-label">Total Bookings</div></div>
+        <div class="c-stat"><div class="c-stat-num">18</div><div class="c-stat-label">Orders Placed</div></div>
+        <div class="c-stat"><div class="c-stat-num">6,240</div><div class="c-stat-label">Reward Points</div></div>
+        <div class="c-stat"><div class="c-stat-num">UGX 2.1M</div><div class="c-stat-label">Total Spent</div></div>
+      </div>
+      <div style="background:linear-gradient(135deg,var(--burgundy),#4a1a1a);border-radius:16px;padding:1.5rem;margin-bottom:2rem;">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--gold);margin-bottom:0.5rem;">💎 Diamond Membership</div>
+        <div style="font-size:0.78rem;color:rgba(255,255,255,0.6);margin-bottom:1rem;">6,240 points · 760 points to next reward</div>
+        <div style="background:rgba(255,255,255,0.1);height:6px;border-radius:3px;overflow:hidden;"><div style="width:89%;height:100%;background:var(--gold);border-radius:3px;"></div></div>
+      </div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--text-dark);margin-bottom:1rem;">Next Appointments</div>
+      <div class="orders-list">
+        ${[
+          {service:'Bridal Hair Consultation',date:'Dec 14, 2025 · 11:00 AM',stylist:'Amara Nalwoga',status:'Confirmed'},
+          {service:'Luxury Facial',date:'Dec 18, 2025 · 2:00 PM',stylist:'Lydia Achieng',status:'Pending'},
+        ].map(a=>`
+          <div class="order-row">
+            <div>
+              <div class="order-id">${a.service}</div>
+              <div class="order-date">📅 ${a.date} · with ${a.stylist}</div>
+            </div>
+            <span class="status-badge ${a.status==='Confirmed'?'status-delivered':'status-pending'}">${a.status}</span>
+            <button class="order-track-btn" onclick="showNotification('Managing appointment...')">Manage</button>
+          </div>
+        `).join('')}
+      </div>
+    `,
+    orders:`
+      <div class="customer-welcome">Order History</div>
+      <div class="customer-sub">Track your orders and download invoices</div>
+      <div class="orders-list" style="margin-top:1.5rem;">
+        ${[
+          {id:'#LM4821',items:'Argan Oil Serum, Gold Face Cream',date:'Dec 12, 2025',total:'UGX 230,000',status:'delivered'},
+          {id:'#LM4805',items:'Matte Lip Kit Collection',date:'Nov 28, 2025',total:'UGX 65,000',status:'delivered'},
+          {id:'#LM4790',items:'HD Lace Front Wig',date:'Nov 15, 2025',total:'UGX 380,000',status:'delivered'},
+        ].map(o=>`
+          <div class="order-row" style="flex-wrap:wrap;gap:0.8rem;">
+            <div>
+              <div class="order-id">${o.id}</div>
+              <div class="order-date">${o.items}</div>
+              <div class="order-date">${o.date}</div>
+            </div>
+            <div class="order-total">${o.total}</div>
+            <span class="status-badge status-${o.status}">${o.status.charAt(0).toUpperCase()+o.status.slice(1)}</span>
+            <button class="order-track-btn" onclick="showNotification('Invoice for ${o.id} downloading...')">Invoice</button>
+          </div>
+        `).join('')}
+      </div>
+    `,
+    bookings:`
+      <div class="customer-welcome">My Appointments</div>
+      <div class="customer-sub">View and manage all your beauty appointments</div>
+      <div class="orders-list" style="margin-top:1.5rem;">
+        ${[
+          {service:'Bridal Hair',date:'Dec 14, 2025',stylist:'Amara N.',status:'pending'},
+          {service:'Luxury Facial',date:'Dec 18, 2025',stylist:'Lydia A.',status:'pending'},
+          {service:'Hair Styling',date:'Nov 30, 2025',stylist:'Amara N.',status:'delivered'},
+          {service:'Nail Art',date:'Nov 14, 2025',stylist:'Emmanuel S.',status:'delivered'},
+        ].map(a=>`
+          <div class="order-row">
+            <div>
+              <div class="order-id">${a.service}</div>
+              <div class="order-date">📅 ${a.date} · ${a.stylist}</div>
+            </div>
+            <span class="status-badge status-${a.status}">${a.status==='delivered'?'Completed':'Upcoming'}</span>
+            ${a.status==='pending'?`<button class="order-track-btn" onclick="showNotification('Booking cancelled (demo)')">Cancel</button>`:'<button class="order-track-btn" onclick="showNotification(\'Rebook this service?\')">Rebook</button>'}
+          </div>
+        `).join('')}
+      </div>
+    `,
+    wishlist:`
+      <div class="customer-welcome">My Wishlist</div>
+      <div class="customer-sub">Products you love, saved for later</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:1.5rem;">
+        ${products.slice(0,3).map(p=>`
+          <div class="product-card">
+            <div class="product-img" style="background-image:url('${p.img}');height:160px;"></div>
+            <div class="product-body">
+              <div class="product-name" style="font-size:0.9rem;">${p.name}</div>
+              <div class="product-price">UGX ${p.price.toLocaleString()}</div>
+              <button class="product-add-btn" style="margin-top:0.8rem;" onclick="addToCart('${p.name}',${p.price},'${p.img}')">Add to Cart</button>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    `,
+    rewards:`
+      <div class="customer-welcome">Reward Points</div>
+      <div class="customer-sub">Your loyalty journey with LUMIÈRE</div>
+      <div style="background:linear-gradient(135deg,var(--burgundy),#4a1a1a);border-radius:20px;padding:2rem;margin:1.5rem 0;text-align:center;">
+        <div style="font-family:'Great Vibes',cursive;font-size:2rem;color:var(--gold);margin-bottom:0.5rem;">6,240 Points</div>
+        <div style="font-size:0.78rem;color:rgba(255,255,255,0.5);">💎 Diamond Tier · 760 points to next reward</div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;">
+        ${[
+          {pts:'500',reward:'Free Eyebrow Threading'},
+          {pts:'1,000',reward:'Free Nail Polish Change'},
+          {pts:'2,500',reward:'50% off Facial'},
+          {pts:'5,000',reward:'Free Hair Treatment'},
+          {pts:'7,500',reward:'Free Massage (1hr)'},
+          {pts:'10,000',reward:'Free Bridal Trial'},
+        ].map(r=>`
+          <div style="background:var(--white);border-radius:12px;padding:1rem;text-align:center;border:1px solid rgba(196,149,106,0.1);">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold);">${r.pts}</div>
+            <div style="font-size:0.68rem;color:var(--text-light);margin-bottom:0.5rem;">points</div>
+            <div style="font-size:0.78rem;color:var(--text-dark);">${r.reward}</div>
+          </div>
+        `).join('')}
+      </div>
+    `,
+    profile:`
+      <div class="customer-welcome">My Profile</div>
+      <div class="customer-sub">Manage your personal information</div>
+      <div style="max-width:500px;margin-top:2rem;">
+        <div style="text-align:center;margin-bottom:2rem;">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=200&q=80" style="width:100px;height:100px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);margin-bottom:1rem;">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--text-dark);">Amara Nalwoga</div>
+          <div style="font-size:0.72rem;color:var(--gold);">💎 Diamond Member</div>
+        </div>
+        <input type="text" class="modal-input" value="Amara Nalwoga">
+        <input type="email" class="modal-input" value="amara@example.com">
+        <input type="tel" class="modal-input" value="+256 700 123456">
+        <input type="text" class="modal-input" value="Kampala, Uganda">
+        <button class="modal-btn" onclick="showNotification('Profile updated successfully! ✦')">Save Changes</button>
+      </div>
+    `
+  };
+  b.innerHTML=pages[page]||pages.overview;
+}
+
+// DASHBOARD OPEN/CLOSE
+function openDashboard(type){
+  if(type==='customer'){
+    document.getElementById('customerDashboard').classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+}
+function closeDashboard(id){
+  document.getElementById(id).classList.remove('open');
+  document.body.style.overflow='';
+}
+
+// MODALS
+function showModal(content){
+  document.getElementById('modalContent').innerHTML=content;
+  document.getElementById('bookingModal').classList.add('open');
+}
+function closeModal(id){
+  document.getElementById(id).classList.remove('open');
+}
+document.getElementById('bookingModal').addEventListener('click',function(e){
+  if(e.target===this)closeModal('bookingModal');
+});
+
+// THEME TOGGLE
+function toggleTheme(){
+  isDark=!isDark;
+  document.documentElement.setAttribute('data-theme',isDark?'dark':'');
+  const btn=document.querySelector('.theme-toggle');
+  if(btn)btn.textContent=isDark?'☀️':'🌙';
+}
+
+// MOBILE MENU
+function openMobileMenu(){document.getElementById('mobileMenu').classList.add('open');}
+function closeMobileMenu(){document.getElementById('mobileMenu').classList.remove('open');}
+
+// NOTIFICATION
+let notifTimer;
+function showNotification(msg){
+  const n=document.getElementById('notification');
+  const t=document.getElementById('notifText');
+  clearTimeout(notifTimer);
+  t.textContent=msg;
+  n.classList.add('show');
+  notifTimer=setTimeout(()=>n.classList.remove('show'),3000);
+}
+
+// CHAT BOT
+function toggleChat(){
+  document.getElementById('chatbot').classList.toggle('open');
+}
+const chatResponses=[
+  "I'd love to help! 💄 Would you like to book an appointment or learn about our products?",
+  "Great question! Our most popular service right now is the Bridal Package ✨",
+  "You can book online right on this page, or WhatsApp us at +256 700 586347 📱",
+  "We recommend the 24K Gold Face Cream for glowing skin! It's a bestseller 🌟",
+  "Our Diamond members get 25% off everything — join the loyalty program today! 👑",
+];
+let chatIdx=0;
+function sendChat(){
+  const inp=document.getElementById('chatInput');
+  const msgs=document.getElementById('chatMsgs');
+  if(!inp.value.trim())return;
+  msgs.innerHTML+=`<div class="chat-msg user">${inp.value}</div>`;
+  inp.value='';
+  setTimeout(()=>{
+    msgs.innerHTML+=`<div class="chat-msg bot">${chatResponses[chatIdx%chatResponses.length]}</div>`;
+    chatIdx++;
+    msgs.scrollTop=msgs.scrollHeight;
+  },800);
+  msgs.scrollTop=msgs.scrollHeight;
+}
+</script>
+</body>
+</html>
